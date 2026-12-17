@@ -1,8 +1,9 @@
-# Leastward reference architecture
+# Leastward publications
 
-The reference architecture of [Leastward](https://github.com/Mcqscan/leastward), as a PDF,
-is served as an asset of this repository's `architecture` release:
+Publications of [Leastward](https://github.com/Mcqscan/leastward), served as release assets.
 
-https://github.com/Mcqscan/leastward-architecture/releases/download/architecture/leastward_reference_architecture.pdf
+The reference architecture (PDF), in the `architecture` release:
+
+https://github.com/Mcqscan/leastward-publications/releases/download/architecture/leastward_reference_architecture.pdf
 
 The link always gives its latest revision.
